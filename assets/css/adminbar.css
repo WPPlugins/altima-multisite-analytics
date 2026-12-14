@@ -1,0 +1,15 @@
+/* Altima Multisite Analytics — admin-bar panel. */
+#wpadminbar #wp-admin-bar-altmsa-page .ab-icon:before { content: "\f239"; top: 2px; }
+#wpadminbar #wp-admin-bar-altmsa-page-panel > .ab-item { height: auto !important; padding: 0 !important; }
+#wpadminbar #altmsa-ab-panel { width: 260px; padding: 10px 12px; line-height: 1.5; white-space: normal; font-size: 13px; color: #f0f0f1; }
+#wpadminbar #altmsa-ab-panel .altmsa-ab-head { font-weight: 600; margin-bottom: 6px; word-break: break-all; }
+#wpadminbar #altmsa-ab-panel .altmsa-ab-head span { display: block; font-weight: 400; color: #a7aaad; font-size: 12px; }
+#wpadminbar #altmsa-ab-panel .altmsa-ab-row { display: flex; align-items: baseline; gap: 6px; padding: 2px 0; }
+#wpadminbar #altmsa-ab-panel .altmsa-ab-row span:first-child { flex: 1 1 auto; color: #c3c4c7; }
+#wpadminbar #altmsa-ab-panel .altmsa-ab-row strong { color: #fff; font-weight: 600; }
+#wpadminbar #altmsa-ab-panel .altmsa-ab-up { color: #68de7c; font-size: 11px; }
+#wpadminbar #altmsa-ab-panel .altmsa-ab-down { color: #ff8085; font-size: 11px; }
+#wpadminbar #altmsa-ab-panel .altmsa-ab-flat { color: #a7aaad; font-size: 11px; }
+#wpadminbar #altmsa-ab-panel .altmsa-ab-sub { margin-top: 8px; padding-top: 6px; border-top: 1px solid rgba(255, 255, 255, .15); color: #a7aaad; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
+#wpadminbar #altmsa-ab-panel .altmsa-ab-link { display: block; margin-top: 8px; color: #72aee6; padding: 0; height: auto; }
+#wpadminbar #altmsa-ab-panel .altmsa-ab-err { color: #ff8085; }
